@@ -1,0 +1,8 @@
+name = "bibliche-router"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# Route ALL traffic for bibliche.com through this worker
+routes = [
+  { pattern = "bibliche.com/*", zone_name = "bibliche.com" }
+]
